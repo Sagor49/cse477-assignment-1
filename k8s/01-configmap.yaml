@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: cse477-2023000010055
+data:
+  DB_HOST: "db"
+  DB_NAME: "noticeboard"
+  DB_USER: "appuser"
+  S3_ENDPOINT: "http://minio:9000"
+  S3_BUCKET: "uploads"
